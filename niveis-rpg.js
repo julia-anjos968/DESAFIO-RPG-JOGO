@@ -131,7 +131,7 @@ console.log(`Depois dos eventos do ${localAtual}, nossa heroína ${nome}`);
 console.log(`da classe ${classe}, surpreende-se com uma nova etapa...`);
 
 // Epílogo - Resultado final
-if (poderInimigo <= 0) {"
+if (poderInimigo <= 0) {
     console.log(`Conquista heroíca! ${nome} vence.`);
     experiencia += 100;
     combatesVencidos++
