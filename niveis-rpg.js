@@ -142,3 +142,183 @@ if (poderInimigo <= 0) {
 
 console.log("");
 console.log("Fim do capítulo - Espere a nova etapa da aventura!");
+
+// nível 03
+
+//NOVOS ELEMENTOS PARA O CASTELO DOS ARRAYS 
+// Inventário mágico 
+let inventario = ["Lança de fogo", "Faca de diamantes", "Armadura de cristal"];
+let aliados = ["Percy Jackson", "Tyson", "Thalia Grace"];
+let inimigosEncontrados = ["Cronos", "Medusa", "Luke castellan"];
+let salasCastelo = ["Biblioteca da sabedoria", "Jardim da reflexão", "Sala de honra"];
+let tesouroColetado = [];
+
+console.log("🏰 Annabeth Chase entra no castelo deslumbrante");
+console.log("Após as minhas conquistas dos níveis anteriores, eu chego ao castelo deslumbrante...");
+console.log("Inventário inicial: " + inventario.length + " itens mágicos");
+
+// CAPÍTULO 1: 
+console.log("");
+console.log(" CAPÍTULO 1: Os Baús de poder do castelo");
+
+// 3.5.1. Declaração e inicialização
+let pocoesEncontradas = ["Recuperação Total", "Poção de velocidade", "Poção de força"];
+let armadilhasAtiradas = []; 
+
+// 3.5.2. Acesso e modificação de elementos
+console.log("Quando estava caminhando pelo castelo deslumbrante, encontrei poções mágicas: " + pocoesEncontradas[0]);
+console.log("As poções mágicas estavam todas completas: " + pocoesEncontradas.length);
+
+// Modificando elemento específico
+inventario[0] = "Poção de Iluminação"; 
+console.log("Logo após, desenvolvi uma poção!");
+
+// 3.5.3. Métodos de array fundamentais
+inventario.push("Corda de vinculação"); // Adiciona no final
+console.log("Adicionei essa corda para vincular e fixar criaturas mágicas! Inventário: " + inventario);
+
+let itemRemovido = inventario.pop(); // Remove do final
+console.log("Precisei tirar um item do meu inventário: " + itemRemovido);
+console.log("Meu inventário atual está assim: " + inventario);
+
+// CAPÍTULO 2: 
+console.log("");
+console.log("CAPÍTULO 2: Explorando a biblioteca da sabedoria");
+
+console.log(" Comecei a exploração das " + salasCastelo.length + " salas de transformação...");
+
+for (let i = 0; i < salasCastelo.length; i++) {
+console.log("Sala " + (i + 1) + ": " + salasCastelo[i]);
+
+// Lógica diferente para cada sala baseada no índice
+if (i === 0) {
+console.log("Encontrei textos mágicos!");
+experiencia += 50;
+} else if (i === 1) {
+console.log("Livros excelentes permitem um poder mágico extraordinário!");
+tesouroColetado.push("Sabedoria de magia");
+} else {
+console.log("Eu vejo mudanças de tempo ao meu redor!");
+vidaAtual -= 10; // Pequeno dano temporal
+}
+}
+
+console.log("A exploração está completa! XP: " + experiencia + " | Vida: " + vidaAtual);
+
+// CAPÍTULO 3: 
+console.log("");
+console.log("CAPÍTULO 3: Convocando os aliados mágicos");
+
+// Recrutando aliados com for tradicional
+console.log("Chamei meus aliados para a luta final:");
+
+for (let i = 0; i < aliados.length; i++) {
+let aliado = aliados[i];
+console.log("Aliado " + (i + 1) + ": " + aliado + " se junta à missão!");
+
+// Cada posição no array determina habilidade especial
+if (i === 0) { 
+console.log("Como líder mágico, " + aliado + " multiplica o poder da equipe!");
+ouro += 50;
+} else if (i === 1) { 
+console.log("Como defensor principal, " + aliado + " aumenta a força!");
+vidaMaxima += 30;
+} else { 
+console.log("Como especialista, " + aliado + " desenvolve habilidades de combate!");
+experiencia += 40;
+}
+}
+
+console.log("A equipe está completa! Ouro: " + ouro + " | Vida máxima: " + vidaMaxima);
+
+// CAPÍTULO 4: 
+console.log("");
+console.log("CAPÍTULO 4: Batalha épica no Castelo");
+
+// Sistema de batalha usando arrays e for tradicional
+let inimigosBatalha = ["Guardião da proteção", "Senhor dos tesouros", "Dragão da sabedoria"];
+let danoRecebido = [];
+
+console.log("Enfrentei" + inimigosBatalha.length + " inimigos épicos!");
+
+// Batalha usando for tradicional para controle preciso
+for (let i = 0; i < inimigosBatalha.length; i++) {
+let inimigo = inimigosBatalha[i];
+let dano = Math.floor(Math.random() * 30) + 10; 
+
+console.log("Rodada " + (i + 1) + " - Enfrentando: " + inimigo);
+console.log("Causei" + dano + " de dano!");
+
+danoRecebido.push(dano); 
+
+// Lógica especial para cada rodada baseada no índice
+if (i === 0) {
+console.log("Primeira vitória! Livros rasgados permitem bônus!");
+tesouroColetado.push("Livros rasgados");
+} else if (i === 1) {
+console.log("Segunda batalha! As trevas acabam com a minha energia, sigo firme!");
+vidaAtual -= 15;
+} else {
+console.log("Batalha final! O dragão desanima! Vitória épica alcançada!");
+experiencia += 100;
+tesouroColetado.push("Escama de fogo");
+}
+}
+
+// Calculando estatísticas da batalha usando for tradicional
+let danoTotal = 0;
+for (let i = 0; i < danoRecebido.length; i++) {
+danoTotal += danoRecebido[i];
+console.log("Rodada " + (i + 1) + " - Dano: " + danoRecebido[i]);
+}
+
+console.log("O Dano total causado foi: " + danoTotal);
+console.log("Os Tesouros coletados são: " + tesouroColetado.length + " itens épicos!");
+
+// === EPÍLOGO:
+console.log("");
+console.log("EPÍLOGO: Eu conquistei o castelo");
+
+// Estatísticas finais da jornada
+console.log("Estatísticas Finais da Aventura:");
+console.log("• Nível alcançado: " + nivel);
+console.log("• Experiência total: " + experiencia);
+console.log("• Vida restante: " + vidaAtual + "/" + vidaMaxima);
+console.log("• Ouro acumulado: " + ouro);
+console.log("• Itens no inventário: " + inventario.length);
+console.log("• Aliados conquistados: " + aliados.length);
+console.log("• Tesouros épicos: " + tesouroColetado.length);
+
+// === ADICIONE SUAS 10+ LINHAS ÉPICAS DE CONTINUAÇÃO AQUI ===
+console.log("");
+console.log(" A LENDA CONTINUA...");
+console.log("Após conquistar o Castelo deslumbrante, apareci transformada.");
+console.log("Após cruzar as Terras perdidas, eu ergui minha armadura de ferro invisível contra as trevas. ");
+console.log("O eco das batalhas que travei tocava como canções antigas no salões do tempo.");
+console.log("Cada passo que dei na areia flamejante fo uma promessa da minha coragem inquebrável.");
+console.log("Os inimigos que derrubei sussurravam em silêncio, lembrando-me de que a verdadeira força vem da jornada.");
+console.log("Ao longe, avistei uma fortaleza de cristal que surgia no horizonte, guardiã de segredos esquecidos.");
+console.log("marcas ancestrais brilhavam diante de mim, gritando para que eu fosse digna de decifrá-las. ");
+console.log("No coração da noite, um portal do fogo abriu-se diante dos meus olhos, convidando-me para um desafio além da imaginação.");
+console.log("Eu sabia que o destino do mundo não estava escrito - cabia a mim programá-lo, linha por linha.");
+console.log("");
+console.log("FIM DO NÍVEL 3 | AGUARDE FUTURAS AVENTURAS NA ACADEMIA DOS CÓDIGOS!");
+
+// EXEMPLO DE DESAFIO EXTRA: Sistema de Raridade
+let itensRaros = [];
+let itensComuns = [];
+                        
+// Classificando itens por raridade usando loops clássicos
+for (let i = 0; i < inventario.length; i++) {
+        let item = inventario[i];
+                            
+if (item.includes("Suprema") || item.includes("Flamejante")) {
+        itensRaros.push(item);
+    } else { 
+        itensComuns.push(item);
+    }
+}
+                        
+console.log("Itens Raros: " + itensRaros);
+console.log("Itens Comuns: " + itensComuns);
+                        
